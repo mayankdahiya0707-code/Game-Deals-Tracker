@@ -3,11 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Game Deals Tracker 🎮</title>
+  <title>Game Deals Tracker</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Game Deals Tracker 🎮</h1>
+
+<header class="navbar">
+  <h1>💸 Game Deals Tracker</h1>
+  <p class="tagline">Find the Best Game Deals Instantly 🎮</p>
+</header>
+
+  <section class="search">
+    <input type="text" id="searchInput" placeholder="Search games...">
+    <button onclick="searchDeals()">Search</button>
+  </section>
+
+  <section class="filters">
+    <select id="sortOption" onchange="sortDeals()">
+      <option value="">Sort By</option>
+      <option value="price">Price (Low → High)</option>
+      <option value="discount">Discount (High → Low)</option>
+    </select>
+  </section>
+
+  <p id="loading" class="loading">Loading deals...</p>
+
+  <section id="dealsContainer"></section>
+
+  <section class="wishlist">
+    <h2>Wishlist ❤️ </h2>
+    <div id="wishlistContainer"></div>
+  </section>
+
   <script src="script.js"></script>
 </body>
 </html>
