@@ -13,28 +13,35 @@
   <p class="tagline">Find the Best Game Deals Instantly 🎮</p>
 </header>
 
-  <section class="search">
-    <input type="text" id="searchInput" placeholder="Search games...">
-    <button onclick="searchDeals()">Search</button>
-  </section>
+<button id="themeBtn" onclick="toggleTheme()">🌙 Dark Mode</button>
 
-  <section class="filters">
-    <select id="sortOption" onchange="sortDeals()">
-      <option value="">Sort By</option>
-      <option value="price">Price (Low → High)</option>
-      <option value="discount">Discount (High → Low)</option>
-    </select>
-  </section>
+<section class="search">
+  <input type="text" id="searchInput" placeholder="Search games...">
+</section>
 
-  <p id="loading" class="loading">Loading deals...</p>
+<section class="filters">
+  <select id="priceFilter" onchange="applyFilters()">
+    <option value="">Filter by Price</option>
+    <option value="low">Below 15</option>
+    <option value="high">Above 15</option>
+  </select>
 
-  <section id="dealsContainer"></section>
+  <select id="sortOption" onchange="applyFilters()">
+    <option value="">Sort By</option>
+    <option value="price">Price (Low → High)</option>
+    <option value="discount">Discount (High → Low)</option>
+  </select>
+</section>
 
-  <section class="wishlist">
-    <h2>Wishlist ❤️ </h2>
-    <div id="wishlistContainer"></div>
-  </section>
+<p id="loading" class="loading">Loading deals...</p>
 
-  <script src="script.js"></script>
+<section id="dealsContainer"></section>
+
+<section class="wishlist">
+  <h2>Wishlist ❤️</h2>
+  <div id="wishlistContainer"></div>
+</section>
+
+<script src="script.js"></script>
 </body>
 </html>
